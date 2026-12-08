@@ -1,0 +1,64 @@
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.csproj.AssemblyReference.cache
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmAlumno.resources
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmLogin.resources
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmMenuPrincipal.resources
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.Properties.Resources.resources
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.csproj.GenerateResource.cache
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.csproj.CoreCompileInputs.cache
+C:\Laboratorios\UniEventMaster\Presentacion\bin\Debug\Presentacion.exe.config
+C:\Laboratorios\UniEventMaster\Presentacion\bin\Debug\Presentacion.exe
+C:\Laboratorios\UniEventMaster\Presentacion\bin\Debug\Presentacion.pdb
+C:\Laboratorios\UniEventMaster\Presentacion\bin\Debug\Datos.dll
+C:\Laboratorios\UniEventMaster\Presentacion\bin\Debug\EntityFramework.dll
+C:\Laboratorios\UniEventMaster\Presentacion\bin\Debug\EntityFramework.SqlServer.dll
+C:\Laboratorios\UniEventMaster\Presentacion\bin\Debug\Negocio.dll
+C:\Laboratorios\UniEventMaster\Presentacion\bin\Debug\Datos.pdb
+C:\Laboratorios\UniEventMaster\Presentacion\bin\Debug\Datos.dll.config
+C:\Laboratorios\UniEventMaster\Presentacion\bin\Debug\Negocio.pdb
+C:\Laboratorios\UniEventMaster\Presentacion\bin\Debug\EntityFramework.xml
+C:\Laboratorios\UniEventMaster\Presentacion\bin\Debug\EntityFramework.SqlServer.xml
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presenta.BC77CD05.Up2Date
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.exe
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.pdb
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmEventos.resources
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmInscripciones.resources
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmLugares.resources
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmPonentes.resources
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmReporteAforo.resources
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmReporteAsistentes.resources
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmReporteConsolidado.resources
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmReporteHistorial.resources
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmReportes.resources
+C:\Laboratorios\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmResponsables.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.csproj.AssemblyReference.cache
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.exe
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.pdb
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\bin\Debug\Presentacion.exe.config
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\bin\Debug\Presentacion.exe
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\bin\Debug\Presentacion.pdb
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\bin\Debug\Datos.dll
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\bin\Debug\EntityFramework.dll
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\bin\Debug\Negocio.dll
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\bin\Debug\Datos.pdb
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\bin\Debug\Datos.dll.config
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\bin\Debug\Negocio.pdb
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\bin\Debug\EntityFramework.xml
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmAlumno.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmEventos.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmInscripciones.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmLogin.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmLugares.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmMenuPrincipal.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmPonentes.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmReporteAforo.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmReporteAsistentes.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmReporteConsolidado.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmReporteHistorial.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmReportes.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.FrmResponsables.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.Properties.Resources.resources
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.csproj.GenerateResource.cache
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presentacion.csproj.CoreCompileInputs.cache
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Presentacion\obj\Debug\Presenta.BC77CD05.Up2Date

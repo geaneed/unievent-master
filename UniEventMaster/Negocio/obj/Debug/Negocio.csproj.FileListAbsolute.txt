@@ -1,0 +1,24 @@
+C:\Laboratorios\UniEventMaster\Negocio\bin\Debug\Negocio.dll
+C:\Laboratorios\UniEventMaster\Negocio\bin\Debug\Negocio.pdb
+C:\Laboratorios\UniEventMaster\Negocio\bin\Debug\Datos.dll
+C:\Laboratorios\UniEventMaster\Negocio\bin\Debug\EntityFramework.dll
+C:\Laboratorios\UniEventMaster\Negocio\bin\Debug\Datos.pdb
+C:\Laboratorios\UniEventMaster\Negocio\bin\Debug\Datos.dll.config
+C:\Laboratorios\UniEventMaster\Negocio\bin\Debug\EntityFramework.xml
+C:\Laboratorios\UniEventMaster\Negocio\obj\Debug\Negocio.csproj.AssemblyReference.cache
+C:\Laboratorios\UniEventMaster\Negocio\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Laboratorios\UniEventMaster\Negocio\obj\Debug\Negocio.csproj.Up2Date
+C:\Laboratorios\UniEventMaster\Negocio\obj\Debug\Negocio.dll
+C:\Laboratorios\UniEventMaster\Negocio\obj\Debug\Negocio.pdb
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Negocio\bin\Debug\Negocio.dll
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Negocio\bin\Debug\Negocio.pdb
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Negocio\bin\Debug\Datos.dll
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Negocio\bin\Debug\EntityFramework.dll
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Negocio\bin\Debug\Datos.pdb
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Negocio\bin\Debug\Datos.dll.config
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Negocio\bin\Debug\EntityFramework.xml
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Negocio\obj\Debug\Negocio.csproj.AssemblyReference.cache
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Negocio\obj\Debug\Negocio.csproj.CoreCompileInputs.cache
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Negocio\obj\Debug\Negocio.csproj.Up2Date
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Negocio\obj\Debug\Negocio.dll
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Negocio\obj\Debug\Negocio.pdb

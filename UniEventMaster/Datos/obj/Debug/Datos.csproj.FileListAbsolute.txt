@@ -1,0 +1,24 @@
+C:\Laboratorios\UniEventMaster\Datos\bin\Debug\Datos.dll.config
+C:\Laboratorios\UniEventMaster\Datos\bin\Debug\Datos.dll
+C:\Laboratorios\UniEventMaster\Datos\bin\Debug\Datos.pdb
+C:\Laboratorios\UniEventMaster\Datos\bin\Debug\EntityFramework.dll
+C:\Laboratorios\UniEventMaster\Datos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Laboratorios\UniEventMaster\Datos\bin\Debug\EntityFramework.xml
+C:\Laboratorios\UniEventMaster\Datos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Laboratorios\UniEventMaster\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Laboratorios\UniEventMaster\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Laboratorios\UniEventMaster\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Laboratorios\UniEventMaster\Datos\obj\Debug\Datos.dll
+C:\Laboratorios\UniEventMaster\Datos\obj\Debug\Datos.pdb
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Datos\bin\Debug\Datos.dll.config
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Datos\bin\Debug\Datos.dll
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Datos\bin\Debug\Datos.pdb
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Datos\bin\Debug\EntityFramework.dll
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Datos\bin\Debug\EntityFramework.SqlServer.dll
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Datos\bin\Debug\EntityFramework.xml
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Datos\bin\Debug\EntityFramework.SqlServer.xml
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Datos\obj\Debug\Datos.csproj.AssemblyReference.cache
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Datos\obj\Debug\Datos.csproj.CoreCompileInputs.cache
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Datos\obj\Debug\Datos.csproj.Up2Date
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Datos\obj\Debug\Datos.dll
+C:\Users\Geanella\Downloads\TF_202412344 (1)\TF_XXXXXXXXX\UniEventMaster\Datos\obj\Debug\Datos.pdb

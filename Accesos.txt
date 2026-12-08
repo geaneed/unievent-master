@@ -1,0 +1,13 @@
+===========================================================
+  					UNIEVENT MASTER 
+===========================================================
+
+[ROL: ADMINISTRADOR - COORDINADOR ACADÉMICO]
+Usuario: admin
+Contrasena: Admin2026*
+Permisos: Control Total (CRUD, Auditoría, Reportes Estadísticos)
+
+[ROL: ASISTENTE - OPERADOR DE REGISTRO]
+Usuario: asistente
+Contrasena: Asistente2026*
+Permisos: Registro de Alumnos e Inscripciones

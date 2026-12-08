@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding="utf-8"?>
+<edmx:Edmx Version="3.0" xmlns:edmx="http://schemas.microsoft.com/ado/2009/11/edmx">
+ <!-- EF Designer content (DO NOT EDIT MANUALLY BELOW HERE) -->
+  <edmx:Designer xmlns="http://schemas.microsoft.com/ado/2009/11/edmx">
+    <!-- Diagram content (shape and connector positions) -->
+    <edmx:Diagrams>
+      <Diagram DiagramId="47a8abf4e8bb498083011f0f1383aaf9" Name="Diagram1">
+        <EntityTypeShape EntityType="model_tf.Alumno" Width="1.5" PointX="3" PointY="6.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="model_tf.Evento" Width="1.5" PointX="3" PointY="1" IsExpanded="true" />
+        <EntityTypeShape EntityType="model_tf.Inscripcion" Width="1.5" PointX="5.25" PointY="1.625" IsExpanded="true" />
+        <EntityTypeShape EntityType="model_tf.Lugar" Width="1.5" PointX="0.75" PointY="1.75" IsExpanded="true" />
+        <EntityTypeShape EntityType="model_tf.Ponente" Width="1.5" PointX="0.75" PointY="6.875" IsExpanded="true" />
+        <EntityTypeShape EntityType="model_tf.Responsable" Width="1.5" PointX="0.75" PointY="10.625" IsExpanded="true" />
+        <AssociationConnector Association="model_tf.FK_Inscripcion_Alumno" ManuallyRouted="false" />
+        <AssociationConnector Association="model_tf.FK_Evento_Lugar" ManuallyRouted="false" />
+        <AssociationConnector Association="model_tf.FK_Evento_Ponente" ManuallyRouted="false" />
+        <AssociationConnector Association="model_tf.FK_Evento_Responsable" ManuallyRouted="false" />
+        <AssociationConnector Association="model_tf.FK_Inscripcion_Evento" ManuallyRouted="false" />
+      </Diagram>
+    </edmx:Diagrams>
+  </edmx:Designer>
+</edmx:Edmx>
